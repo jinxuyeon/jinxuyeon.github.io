@@ -15,10 +15,10 @@ export const projects: Project[] = [
     featured: true,
     summary: '채팅, 문서, 게시판, 근태, 결재, CRM, AI를 한 앱으로 묶어 회사 서버 안에서만 돌게 만든 사내 업무 플랫폼',
     intro:
-      '채팅, 문서, 게시판, 근태, 결재, CRM, AI를 한 앱으로 묶어 회사 서버 안에서만 돌게 만든 사내 업무 플랫폼입니다. 실시간 공동 편집 문서, 채널·DM 채팅, 등급별 게시판, 파일 첨부와 자료실, 전자결재·근태, ⌘K 통합 검색, AI 어시스턴트, CRM, 협업 공간(칸반·일정), 관리자 콘솔의 **프론트엔드 전체**를 맡았습니다. 2026년 10월 28일 MVP를 마쳤고 11월 16일 사내 실사용으로 전환해, 지금은 유지보수와 개선을 이어 가고 있습니다. 코드와 [7분 시연 영상](https://github.com/N-utti/zenith/releases/tag/demo-2026-10)은 [github.com/N-utti/zenith](https://github.com/N-utti/zenith)에 공개돼 있습니다.',
+      '채팅, 문서, 게시판, 근태, 결재, CRM, AI를 한 앱으로 묶어 회사 서버 안에서만 돌게 만든 사내 업무 플랫폼입니다. 실시간 공동 편집 문서, 채널·DM 채팅, 등급별 게시판, 파일 첨부와 자료실, 전자결재·근태, ⌘K 통합 검색, AI 어시스턴트, CRM, 협업 공간(칸반·일정), 관리자 콘솔의 **프론트엔드 전체**를 맡았습니다. 2026년 10월 28일 MVP를 마쳤고 11월 16일 사내 실사용으로 전환한 뒤 11월 말까지 유지보수와 개선을 맡았습니다. 코드와 [7분 시연 영상](https://github.com/N-utti/zenith/releases/tag/demo-2026-10)은 [github.com/N-utti/zenith](https://github.com/N-utti/zenith)에 공개돼 있습니다.',
     role: '프론트엔드 전체',
     team: EMPLOYED_TEAM,
-    period: '2026.07 ~',
+    period: '2026.07 ~ 11',
     stack: ['React 19', 'Vite', 'TanStack Query', 'TipTap', 'Yjs', 'Tailwind CSS v4', 'Tauri 2'],
     // 카드 이야기(소켓·배지)와 이어지는 숫자가 없어 전부 상세 머리에만 둔다
     facts: [
