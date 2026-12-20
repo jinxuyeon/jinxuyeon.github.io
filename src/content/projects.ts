@@ -1127,6 +1127,15 @@ export const projects: Project[] = [
 
 export const otherProjects: MinorProject[] = [
   {
+    title: '모두 (Modu)',
+    summary: '필요한 앱을 골라 붙여 쓰는 개인 워크스페이스',
+    detail:
+      '주 개발자가 따로 있는 [운영 중인 서비스](https://moduuu.app)에 프론트엔드로 기여(커밋의 약 4분의 1). 습관 트래커 앱을 추가하고 투두리스트에 일괄 삭제, 눌러서 바로 추가·수정을 구현. 앱 마켓과 상단 헤더를 개편하고, 설치한 앱을 다시 켜면 마지막으로 보던 화면이 열리게 함. 가입자 약 40명, 최근 30일 활동 약 30명(2026.12 기준)',
+    role: '기여 · 프론트엔드',
+    period: '2026.08 ~ 12',
+    stack: ['Next.js 16', 'React 19', 'TS', 'Tailwind v4'],
+  },
+  {
     title: '핵플레이',
     summary: '브라우저에서 코드를 쓰고 실행하는 웹 개발 학습 플랫폼',
     detail:
